@@ -1,0 +1,4 @@
+Mathématiques,15,12,14,5
+Physique,14,10,13,4
+Français,16,15,14,3
+Histoire,12,11,13,2

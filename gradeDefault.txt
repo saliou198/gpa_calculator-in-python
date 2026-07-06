@@ -1,0 +1,5 @@
+Calculus II,0(20),0(30),0(40),0(10),4
+Physics II,0(15),0(25),0(45),0(15),4
+English Composition II,0(15),0(30),0(40),0(15),3
+Introduction to Programming,0(20),0(30),0(35),0(15),3
+History,0(20),0(30),0(40),0(10),2
