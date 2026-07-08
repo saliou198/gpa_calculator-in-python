@@ -1,6 +1,8 @@
+import tkinter as tk
 from gpa_calculator import (
     Subject,
     FrenchSubject,
+    GPAApp,
     load_subjects_from_file,
     load_french_subjects_from_file,
     save_subjects_to_file,
@@ -90,9 +92,25 @@ def compute_gpa_from_file():
         print("No grade found in grade.txt")
 
 
+def launch_gui():
+    root = tk.Tk()
+    app = GPAApp(root)
+    root.mainloop()
+
+
 def main():
     print("\t Welcome to the GPA calculator")
     print("\t This program will help you calculate your GPA based on your grades")
+    print()
+    print("How would you like to use the calculator?")
+    print("Press 1 for Command Line Interface (CLI)")
+    print("Press 2 for Graphical Interface (GUI)")
+    mode = int(input("Enter your choice: "))
+
+    if mode == 2:
+        launch_gui()
+        return
+
     print("\t You can either enter your grades manually or load them from a file")
     print("\t If you want to compute your grades from a file, modify the grade.txt file and put your grades in it")
     input("Press enter to continue...")
