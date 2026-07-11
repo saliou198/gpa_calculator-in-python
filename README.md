@@ -1,5 +1,6 @@
 # GPA Calculator
 
+Just do pip install -r requirements i was trying to lean docker
 A Python GPA calculator supporting both **American** and **French** grading systems, with CLI and GUI (tkinter) interfaces.
 
 ## Features
